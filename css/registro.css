@@ -1,0 +1,269 @@
+/*=========================
+        GENERALES
+==========================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+    background:#d4d4d4;
+
+}
+
+/*=========================
+        NAVBAR
+==========================*/
+
+.navbar{
+
+    background:linear-gradient(90deg,#65fd93);
+
+}
+
+.navbar-brand{
+
+    font-size:28px;
+    letter-spacing:1px;
+
+}
+
+.logo{
+    width: 200px;
+    height: auto;
+}
+
+.logo:hover{
+    transform: scale(1.05);
+}
+
+/*=========================
+    PANEL IZQUIERDO
+==========================*/
+
+.informacion{
+
+    background:linear-gradient(135deg,#1d2222,#78bb84);
+    color:#fff;
+    padding:60px;
+
+}
+
+.informacion h1{
+
+    font-size:48px;
+    font-weight:bold;
+    margin-bottom:25px;
+
+}
+
+.informacion p{
+
+    font-size:18px;
+    line-height:30px;
+    margin-bottom:40px;
+
+}
+
+.informacion ul{
+
+    list-style:none;
+    padding:0;
+
+}
+
+.informacion li{
+
+    margin-bottom:20px;
+    font-size:18px;
+
+}
+
+.informacion i{
+
+    color:#ffd43b;
+    margin-right:10px;
+
+}
+
+/*=========================
+        CARD
+==========================*/
+
+.registro-card{
+
+    width:100%;
+    max-width:650px;
+    border:none;
+    border-radius:18px;
+    padding:20px;
+
+}
+
+.registro-card h2{
+
+    font-weight:bold;
+    margin-bottom:10px;
+
+}
+
+.registro-card p{
+
+    color:#666;
+    margin-bottom:25px;
+
+}
+
+/*=========================
+        INPUTS
+==========================*/
+
+.form-control{
+
+    height:50px;
+    border-radius:10px;
+
+}
+
+.form-control:focus{
+
+    box-shadow:none;
+    border:2px solid #0d6efd;
+
+}
+
+label{
+
+    font-weight:600;
+    margin-bottom:5px;
+
+}
+
+/*=========================
+        PASSWORD
+==========================*/
+
+#mostrarPassword{
+
+    position:absolute;
+    right:18px;
+    top:43px;
+    cursor:pointer;
+    color:#6c757d;
+    font-size:20px;
+
+}
+
+#mostrarPassword:hover{
+
+    color:#0d6efd;
+
+}
+
+/*=========================
+        BOTON
+==========================*/
+
+.btn-primary{
+
+    background:#0d6efd;
+    border:none;
+    border-radius:10px;
+    height:50px;
+    font-size:17px;
+    transition:.3s;
+
+}
+
+.btn-primary:hover{
+
+    background:#084298;
+    transform:translateY(-2px);
+
+}
+
+/*=========================
+        LINKS
+==========================*/
+
+a{
+
+    text-decoration:none;
+
+}
+
+a:hover{
+
+    text-decoration:underline;
+
+}
+
+/*=========================
+        FOOTER
+==========================*/
+
+footer{
+
+    background:#212529;
+    color:#fff;
+    padding:30px 0;
+
+}
+
+footer p{
+
+    margin-bottom:8px;
+
+}
+
+/* Botón Iniciar Sesión */
+
+.btn-login{
+    background-color: #000000;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 10px 20px;
+    transition: 0.3s;
+}
+
+.btn-login:hover{
+    background-color: #60646a;
+    color: #ffffff;
+    border-color: #ffffff;
+}
+
+/*=========================
+        RESPONSIVE
+==========================*/
+
+@media(max-width:991px){
+
+    .registro-card{
+
+        margin:40px 15px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .registro-card{
+
+        padding:15px;
+
+    }
+
+    .navbar-brand{
+
+        font-size:22px;
+
+    }
+
+}
